@@ -12,7 +12,7 @@ AI 코딩 에이전트 사용자용 스킬·프롬프트 추천 + 자동 설치 
 
 ```bash
 mkdir -p ~/.claude/skills/skill-finder && \
-  curl -fsSL https://raw.githubusercontent.com/{YOUR_REPO}/skill-finder-codex/main/SKILL.md \
+  curl -fsSL https://raw.githubusercontent.com/ieum16/skill-finder/main/SKILL.md \
   -o ~/.claude/skills/skill-finder/SKILL.md
 ```
 
@@ -21,7 +21,7 @@ mkdir -p ~/.claude/skills/skill-finder && \
 방법 1 — 글로벌 프롬프트 저장:
 ```bash
 mkdir -p ~/.codex/prompts
-curl -fsSL https://raw.githubusercontent.com/{YOUR_REPO}/skill-finder-codex/main/SKILL.md \
+curl -fsSL https://raw.githubusercontent.com/ieum16/skill-finder/main/SKILL.md \
   -o ~/.codex/prompts/skill-finder.md
 ```
 
@@ -32,7 +32,7 @@ curl -fsSL https://raw.githubusercontent.com/{YOUR_REPO}/skill-finder-codex/main
 
 ```bash
 mkdir -p .cursor/rules
-curl -fsSL https://raw.githubusercontent.com/{YOUR_REPO}/skill-finder-codex/main/SKILL.md \
+curl -fsSL https://raw.githubusercontent.com/ieum16/skill-finder/main/SKILL.md \
   -o .cursor/rules/skill-finder.mdc
 ```
 
